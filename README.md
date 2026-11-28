@@ -205,11 +205,11 @@ How quality was assessed: 280 unit tests (routing, schema conversion, citation c
 
 - **Access:** https://improvednotes-d0907.web.app in Chrome (no account needed: press **Start writing**), the Android APK above, or iPhone and iPad through the web app. No cost to the user. AI needs an internet connection; on-device jobs and your cached notes work offline.
 - **Main task:** capture or write a note, then use the Insight column. A successful result is a summary and answers whose numbered sources open the exact passage in your own note.
-- **Checks to try** (also what the scripted run covers):
+- **Checks to try:**
 
 | Case | Should happen | Result |
 |---|---|---|
-| Write three lines, select them, Summarize | Streamed summary with an On-device or Cloud badge | Passed in the scripted run on the live site |
+| Write three lines, select them, Summarize | Streamed summary with an On-device or Cloud badge | Passed in an earlier scripted run on the live site |
 | Ask a question about a note | Answer with numbered sources; quotes found in the note | Passed; a quote that isn't in the note is dropped before it reaches the screen |
 | Paste a website link | Preview split into notes under a topic you name | Passed |
 | Concept picture of a topic | A picture, what it shows and its parts, about 7 seconds | Passed |
@@ -217,7 +217,7 @@ How quality was assessed: 280 unit tests (routing, schema conversion, citation c
 | Edit the same note on two devices, one offline | Prompt to keep mine / theirs / both; nothing lost | Passed on the emulators in a real browser; 3 harness tests fail on Node 26 |
 | Turn the network off, then make flashcards | Still works on-device | Needs Chrome with Gemini Nano; falls back to cloud message otherwise |
 
-The scripted run on the live site (`npm run demo`, visible Chrome) passed 72 checks and found 2 problems; the report is kept locally.
+An earlier scripted run on the live site (`npm run demo`, visible Chrome) passed 72 checks and found 2 problems. That script was written for an earlier layout and needs updating: it currently stops at its first step, which waits for a welcome page that no longer exists.
 
 ### Limits, and what happens when something goes wrong
 

@@ -17,7 +17,7 @@ Every AI feature goes through **Firebase AI Logic hybrid inference**: short jobs
 - [x] Public repository with an Apache-2.0 license
 - [x] Runs against a live Firebase project (`improvednotes-d0907`; `npm run doctor`)
 - [x] Hosted demo URL: https://improvednotes-d0907.web.app
-- [x] Scripted end-to-end run on the live site (72 checks passed, 2 problems; see `npm run demo`)
+- [ ] Scripted end-to-end run on the live site: an earlier version passed 72 checks (2 problems), but the script predates the current layout and must be updated (see `npm run demo`)
 - [ ] Clean demo run after the latest fixes (picture notes, note search retry)
 - [ ] On-device inference confirmed **in the app** in Chrome: Nano works from the console, but the On-device badge on a short text task has not been seen yet
 - [ ] App Check debug token documented for judges (the live site uses reCAPTCHA Enterprise; judges need a visible, non-headless Chrome)

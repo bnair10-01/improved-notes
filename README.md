@@ -6,7 +6,7 @@ Built specifically for the hackathon, on Firebase, and open source under Apache-
 
 **Live:** https://improvednotes-d0907.web.app (Chrome recommended; on-device AI needs Gemini Nano).
 
-**Demo:** [https://youtu.be/4PtjHrJmkXs](https://youtu.be/Q0UBZTZDbKY)
+**Demo:** https://youtu.be/Q0UBZTZDbKY
 ## Download
 
 | Where | Get it |

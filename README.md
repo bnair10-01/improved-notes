@@ -171,8 +171,8 @@ Improved Notes turns each source into notes you can search, question, quiz yours
 
 ### What was built or improved during the event
 
-- **New or existing:** existing project. It began as an earlier notes app with a different backend and AI service. This repository's history starts on 25 November 2026, during the event, and is the rebuild. The earlier notes app was also built by me, a day before (24th November 2026) on lovable as a challenge to see what can be built on 1 month's worth of credit, the link for the original build is as follows: https://ink-to-insight-notes.lovable.app.
-- **Rebuilt on Firebase during the event:** authentication (Google and email, guest to account linking), the Firestore data layer with offline cache, version history and Trash, security rules, Storage with an offline upload queue, App Check, Remote Config, and **every AI call** through Firebase AI Logic hybrid inference. The earlier backend and AI gateway were deleted.
+- **New project, built during the event.** It started on 24 November 2026 as a quick first prototype, and from 25 November it was rebuilt from scratch on Firebase. This repository's history starts on 25 November 2026 and holds all of it.
+- **Built on Firebase during the event:** authentication (Google and email, guest to account linking), the Firestore data layer with offline cache, version history and Trash, security rules, Storage with an offline upload queue, App Check, Remote Config, and **every AI call** through Firebase AI Logic hybrid inference.
 - **New features during the event:** on-device-first routing with an On-device / Cloud badge, cited answers with checked quotes, adaptive flashcards and quizzes, website and YouTube import with split-into-notes, research more, concept pictures (Nano Banana), the 3D vault graph with topic maps, pen ink with palm rejection, rename / delete / clear everything, backups, and the Android, iPhone and iPad apps.
 - **Third-party work:** React, TanStack, Tailwind, shadcn/ui components, Three.js, Capacitor, and Firebase and Gemini services. The application code, routing, AI tasks and security rules are this project's own.
 

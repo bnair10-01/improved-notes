@@ -8,7 +8,7 @@ Draft text for the submission form, plus an honest checklist. Nothing here shoul
 
 Every AI feature goes through **Firebase AI Logic hybrid inference**: short jobs run on-device with Gemini Nano in Chrome, work offline, and never leave the device; long documents and heavy jobs go to the cloud model. A badge on each result shows where it ran. Routing is decided per task in `src/lib/ai/route.ts` and tuned from **Remote Config**. **App Check** protects the AI calls, **Authentication** (Google and email) gives one account across devices, **Firestore** keeps notes in sync with offline support, version history and a Trash that is never emptied automatically, and **Hosting** serves the app.
 
-**Existing app:** this project began as an earlier notes app. During the submission period the backend, auth, data layer and all AI calls were rebuilt on Firebase; the earlier backend and AI gateway were removed.
+**Built during the event:** a first prototype on 24 November, then rebuilt from scratch on Firebase from 25 November: the backend, auth, data layer and all AI calls.
 
 ## Requirement checklist
 

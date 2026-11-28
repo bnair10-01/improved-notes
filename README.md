@@ -161,8 +161,6 @@ Not yet verified or not built:
 - Slides and audio imports are not split into notes automatically; press **Split into notes** afterwards.
 - A physical Android phone; `scripts/setup-backups.sh` Storage commands are unchecked.
 
-## For judges
-
 ### Who it is for, and why they would use it
 
 **Students and self-learners** who collect notes as photos of handwritten pages, lecture recordings, PDFs, web pages and videos, and never go back to them. Example situation: after a week of lectures you have 40 photos, two recordings and a stack of links. Today you retype, or paste everything into a chatbot that forgets it tomorrow and sends your notes to a server.

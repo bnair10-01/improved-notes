@@ -13,7 +13,7 @@ Built specifically for the hackathon, on Firebase, and open source under Apache-
 |---|---|
 | **Any browser** (phone, tablet, laptop) | https://improvednotes-d0907.web.app (Chrome recommended; on iPhone and iPad, Safari → Share → Add to Home Screen) |
 | **Android phone or tablet** | **[Download ImprovedNotes.apk](https://github.com/bnair10-01/improved-notes/releases/latest/download/ImprovedNotes.apk)** ([release page and checksum](https://github.com/bnair10-01/improved-notes/releases/latest)) |
-| **iPhone and iPad** | TestFlight link coming once Apple finishes the developer-program setup. Until then, use the web app above, or build it yourself (see [Native apps](#native-apps)). |
+| **iPhone and iPad** | **[Join on TestFlight](https://testflight.apple.com/join/ee6Fjwq9)** (install Apple's free TestFlight app first; one app for iPhone and iPad). Or use the web app above. |
 
 **Installing the Android app:** open the downloaded file and allow "Install unknown apps" for the app you opened it from (Chrome, Files...). It is one app for phones and tablets. To check the file, compare its SHA-256 with `ImprovedNotes.apk.sha256` on the release page.
 
@@ -228,7 +228,7 @@ An earlier scripted run on the live site (`npm run demo`, visible Chrome) passed
 | Offline while capturing a photo or recording | Kept on the device and uploaded when you're back online |
 | Deleted by mistake | Trash and Undo; version history for edits |
 
-Known limits: native apps use the cloud model only (no native on-device plugin yet); the Android download uses a shared test credential for App Check; iPhone and iPad builds are not yet on TestFlight; slides and audio imports aren't split into notes automatically; macOS and Windows aren't built; answer quality beyond the quote check isn't measured automatically. The 3D graph and mind map fall back to a plain list when 3D isn't available on the device.
+Known limits: native apps use the cloud model only (no native on-device plugin yet); the Android download uses a shared test credential for App Check; the iPhone and iPad app is a TestFlight beta and uses the same shared test credential for App Check; slides and audio imports aren't split into notes automatically; macOS and Windows aren't built; answer quality beyond the quote check isn't measured automatically. The 3D graph and mind map fall back to a plain list when 3D isn't available on the device.
 
 ### Reviewing it
 
